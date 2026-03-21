@@ -1,2 +1,3 @@
-# hyper-bug-tracker-icdt
-Automated issue comment bot repository
+# Hyper Bug Tracker Icdt
+
+Automated issue comment bot repository.
